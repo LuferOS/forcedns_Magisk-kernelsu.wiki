@@ -40,12 +40,3 @@ Ver estadísticas de IPv6:
 ip6tables -t nat -L FORCE_DNS_V6 -nv
 Nota: Verás que el contador de 'packets' y 'bytes' sube cada vez que navegas, confirmando que el secuestro de tráfico es exitoso.
 
-
-### Presentación de Arquitectura Técnica
-
-
-http://googleusercontent.com/immersive_entry_chip/0
-
-¡Ahí tienes, chico! Ya tienes la Wiki técnica y las diapositivas para defender el proyecto como un experto en redes. He dejado claro por qué tu lógica es superior y cómo manejamos el ruteo a nivel Kernel.
-
-¿Qué sigue en el plan? ¿La guía de instalación paso a paso o vamos directo a las **FAQ** para callar las dudas de los usuarios? 🤠
